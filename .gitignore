@@ -319,3 +319,15 @@ web/out/
 # Regenerate with `npm run harvest:buildlist`.
 buildlist-*.yml
 buildlist-*.yml.progress.json
+
+# Extra environment, browser session, and key exclusions
+.env.*
+**/.env.*
+!.env.example
+.chrome-profile/
+**/.chrome-profile/
+*user-data-dir*
+playwright/.auth/
+*.storageState.json
+*.pem
+*.key
